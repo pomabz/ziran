@@ -1,0 +1,12 @@
+[project]
+name = "ziran"
+version = "0.1.0"
+description = "NautilusTrader + Alpaca MVP(美股 1m,paper/实盘)"
+requires-python = ">=3.12"
+dependencies = [
+    "nautilus_trader>=1.226",
+    "nautilus-alpaca @ file:///home/pos/ws/ziran/external/nautilus-alpaca",
+]
+
+[tool.uv]
+package = false
